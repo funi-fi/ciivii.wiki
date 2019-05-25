@@ -1,16 +1,27 @@
+# 1. Check that you have all the parts
 ![20190522_215049](https://user-images.githubusercontent.com/37023311/58368593-f0979a80-7ef7-11e9-955b-81932d128166.jpg)
 
+# 2. Solder 1K resistors (audio jack tip - OpAmp output)
+![20190522_220350](https://user-images.githubusercontent.com/37023311/58368594-f1303100-7ef7-11e9-80ec-f7835a013da5.jpg)
+
+# 3. Leave bit of resistor wire for the connection shown below
+(The feedback resistors R4&R5 are obsolete, this will be fixed in next hw version)
+![20190522_220450](https://user-images.githubusercontent.com/37023311/58368595-f1303100-7ef7-11e9-892e-ed05e92b40b8.jpg)
+
+# 4.
+![20190522_220622](https://user-images.githubusercontent.com/37023311/58368596-f1303100-7ef7-11e9-8e9a-9bb7ef44c05b.jpg)
+
+# 5.
+![20190522_220707](https://user-images.githubusercontent.com/37023311/58368597-f1303100-7ef7-11e9-9a8f-a828898f7310.jpg)
+
+# 6.
 ![20190522_224304](https://user-images.githubusercontent.com/37023311/58368616-f3928b00-7ef7-11e9-809b-e69a4b9178ac.jpg)
 
 ![20190522_224205](https://user-images.githubusercontent.com/37023311/58368614-f2f9f480-7ef7-11e9-9e80-74508b032b1d.jpg)
 
-![20190522_220350](https://user-images.githubusercontent.com/37023311/58368594-f1303100-7ef7-11e9-80ec-f7835a013da5.jpg)
-![20190522_220450](https://user-images.githubusercontent.com/37023311/58368595-f1303100-7ef7-11e9-892e-ed05e92b40b8.jpg)
-![20190522_220622](https://user-images.githubusercontent.com/37023311/58368596-f1303100-7ef7-11e9-8e9a-9bb7ef44c05b.jpg)
-![20190522_220707](https://user-images.githubusercontent.com/37023311/58368597-f1303100-7ef7-11e9-9a8f-a828898f7310.jpg)
 ![20190522_220958](https://user-images.githubusercontent.com/37023311/58368598-f1303100-7ef7-11e9-850d-724dd1793a11.jpg)
 
-----------
+
 
 ![20190522_221224](https://user-images.githubusercontent.com/37023311/58368600-f1c8c780-7ef7-11e9-9a09-96cc080cca48.jpg)
 ![20190522_221402](https://user-images.githubusercontent.com/37023311/58368601-f1c8c780-7ef7-11e9-9048-b8c7230426fa.jpg)
