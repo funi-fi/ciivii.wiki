@@ -33,8 +33,10 @@ Tools/Board/Digispark(default-16.5mhz)
 
 ### Resources
 
-***Arduino website***
+Arduino website:
+
 https://www.arduino.cc/
 
-***Digispark Wiki***
+Digispark Wiki:
+
 http://digistump.com/wiki/digispark
