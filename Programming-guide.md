@@ -1,5 +1,3 @@
-# Programming guide
-
 ### Funifi CiiVii uses Digispark breakout board
 The microcontroller board is a clone of discontinued open hardware project Digispark (by Digistump), which uses the popular Attiny85 microcontroller. These clones are easily available eg from Aliexpress. There are two versions of the board with either male USB A type plug, that plugs directly to your computer or female Micro B type, which you need to connect with USB micro cable.
 
