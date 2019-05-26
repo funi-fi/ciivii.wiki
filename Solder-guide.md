@@ -53,14 +53,16 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 ### 18. Add tape behind disc pot metal plate as protection
 ![20190522_223048](https://user-images.githubusercontent.com/37023311/58368609-f2615e00-7ef7-11e9-9898-cd1fbb693134.jpg)
 
-### 19.
+### 19. Solder pins to the two breakout boards. !! Notice the correct side !! 
 ![20190522_223703](https://user-images.githubusercontent.com/37023311/58368611-f2f9f480-7ef7-11e9-9c8d-6f1bdef512de.jpg)
+- The black microcontroller board: Pins on the front side (side that has the components)
+- The red DAC board: Pins on the back side (side without components)
+- As with headers solder only one pin first & double check that pins on correct side, solder the rest
 
-### 20.
-![20190522_223759](https://user-images.githubusercontent.com/37023311/58368612-f2f9f480-7ef7-11e9-80f6-f459ca1df51e.jpg)
-
-### 21.
+### 20. After soldering the pins, you can remove the black plastic (optional)
 ![20190522_224113](https://user-images.githubusercontent.com/37023311/58368613-f2f9f480-7ef7-11e9-8a41-67ddaf98f209.jpg)
+- If you do this, trim also couple of millimeters of each leg
+- This slims the thickness a bit
 
-### 22.
+### 21. Plug the breakout boards on their correct places
 ![20190522_224228](https://user-images.githubusercontent.com/37023311/58368615-f3928b00-7ef7-11e9-998f-dd63a359e335.jpg)
