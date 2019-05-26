@@ -17,7 +17,7 @@ http://digistump.com/wiki/digispark/tutorials/connecting
 https://github.com/funi-fi/ciivii/tree/master/Code/Funifi_CIiVIi_v01_alpha
 
 4. Change your target board to Digispark
->> Tools/Board/Digispark(default-16.5mhz)
+Tools/Board/Digispark(default-16.5mhz)
 
 5. Compile the code to check there is no error messages
 
