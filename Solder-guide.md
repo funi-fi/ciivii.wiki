@@ -57,8 +57,7 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 ![20190522_223703](https://user-images.githubusercontent.com/37023311/58368611-f2f9f480-7ef7-11e9-9c8d-6f1bdef512de.jpg)
 
 ### 20.
-![20190522_223759](https://user-images.githubusercontent.com/37023311/58368612-f2f9f480-7ef7-11e9-80f6-
-f459ca1df51e.jpg)
+![20190522_223759](https://user-images.githubusercontent.com/37023311/58368612-f2f9f480-7ef7-11e9-80f6-f459ca1df51e.jpg)
 
 ### 21.
 ![20190522_224113](https://user-images.githubusercontent.com/37023311/58368613-f2f9f480-7ef7-11e9-8a41-67ddaf98f209.jpg)
