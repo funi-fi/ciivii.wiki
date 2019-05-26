@@ -14,10 +14,10 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 ### 5. Solder 2.2K resistor for the pot wiper
 ![20190522_220707](https://user-images.githubusercontent.com/37023311/58368597-f1303100-7ef7-11e9-9a8f-a828898f7310.jpg)
 
-##3 6. Option A) Using sockets, replaceable but taller
+### 6. Option A) Using sockets, replaceable but taller
 ![20190522_224205](https://user-images.githubusercontent.com/37023311/58368614-f2f9f480-7ef7-11e9-9e80-74508b032b1d.jpg)
 
-### 7. Option B) without sockets, non-replaceable but thinner (jump to point 12)
+### 7. Option B) without sockets, non-replaceable but thinner (jump to #12)
 ![20190522_224304](https://user-images.githubusercontent.com/37023311/58368616-f3928b00-7ef7-11e9-809b-e69a4b9178ac.jpg)
 
 ### 8. Solder op amp IC socket, direction marker on top 
@@ -26,11 +26,11 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 ### 9. Place female headers, solder only one pin on each header first! 
 ![20190522_221224](https://user-images.githubusercontent.com/37023311/58368600-f1c8c780-7ef7-11e9-9a09-96cc080cca48.jpg)
 
-### 10. Clothes peg is ok helping hand, straighten headers, solder the rest of pins
-![20190522_221402](https://user-images.githubusercontent.com/37023311/58368601-f1c8c780-7ef7-11e9-9048-b8c7230426fa.jpg)
-
-### 11. Sockets in place and aligned
+### 10. Use clothes peg as helping hand, straighten headers
 ![20190522_221511](https://user-images.githubusercontent.com/37023311/58368602-f1c8c780-7ef7-11e9-929b-03aa040f03ac.jpg)
+
+### 11. Flip board & solder the rest of the pins
+![20190522_221402](https://user-images.githubusercontent.com/37023311/58368601-f1c8c780-7ef7-11e9-9048-b8c7230426fa.jpg)
 
 ### 12. Trim the middle pin and small black taps off from the audio socket
 ![20190522_221803](https://user-images.githubusercontent.com/37023311/58368603-f1c8c780-7ef7-11e9-8813-97fd1981864b.jpg)
@@ -50,21 +50,18 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 ### 17. Disc pot pins don't match the holes quite, bend like so:
 ![20190522_222416](https://user-images.githubusercontent.com/37023311/58368605-f2615e00-7ef7-11e9-94af-a42a3d525a35.jpg)
 
-### 18. Add masking tape behind disc pot metal plate as protection
+### 18. Add tape behind disc pot metal plate as protection
 ![20190522_223048](https://user-images.githubusercontent.com/37023311/58368609-f2615e00-7ef7-11e9-9898-cd1fbb693134.jpg)
 
 ### 19.
-![20190522_223700](https://user-images.githubusercontent.com/37023311/58368610-f2f9f480-7ef7-11e9-95f3-21bd997f4b96.jpg)
-
-### 20.
 ![20190522_223703](https://user-images.githubusercontent.com/37023311/58368611-f2f9f480-7ef7-11e9-9c8d-6f1bdef512de.jpg)
 
-### 21.
+### 20.
 ![20190522_223759](https://user-images.githubusercontent.com/37023311/58368612-f2f9f480-7ef7-11e9-80f6-
 f459ca1df51e.jpg)
 
-### 22.
+### 21.
 ![20190522_224113](https://user-images.githubusercontent.com/37023311/58368613-f2f9f480-7ef7-11e9-8a41-67ddaf98f209.jpg)
 
-### 23.
+### 22.
 ![20190522_224228](https://user-images.githubusercontent.com/37023311/58368615-f3928b00-7ef7-11e9-998f-dd63a359e335.jpg)
