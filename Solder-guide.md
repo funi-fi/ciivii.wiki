@@ -14,11 +14,13 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 ### 5. Solder 2.2K resistor for the pot wiper
 ![20190522_220707](https://user-images.githubusercontent.com/37023311/58368597-f1303100-7ef7-11e9-9a8f-a828898f7310.jpg)
 
-### 6. Option A) Using sockets, replaceable but taller
+### 6. Option A) Using sockets, replaceable but taller (recommended)
 ![20190522_224205](https://user-images.githubusercontent.com/37023311/58368614-f2f9f480-7ef7-11e9-9e80-74508b032b1d.jpg)
 
 ### 7. Option B) without sockets, non-replaceable but thinner (jump to #12)
 ![20190522_224304](https://user-images.githubusercontent.com/37023311/58368616-f3928b00-7ef7-11e9-809b-e69a4b9178ac.jpg)
+- This for more experienced builders and maybe only for your second board.
+- Funifi CiiVii is in prototype stage, there might be changes that are easier with the socket option
 
 ### 8. Solder op amp IC socket, direction marker on top 
 ![20190522_220958](https://user-images.githubusercontent.com/37023311/58368598-f1303100-7ef7-11e9-850d-724dd1793a11.jpg)
@@ -43,9 +45,11 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 
 ### 15. Pot-option B) Trim pot, needs tool to tweak
 ![20190522_222646](https://user-images.githubusercontent.com/37023311/58368607-f2615e00-7ef7-11e9-93d0-c67e6f7713b2.jpg)
+- Trim pot not included, source a 10K trim pot yourself
 
 ### 16. Pot-option C) Standard pot, best feel, but very tall
 ![20190522_222813](https://user-images.githubusercontent.com/37023311/58368608-f2615e00-7ef7-11e9-8b62-4c9e193e6e5b.jpg)
+- Standard pot not included, source a 10K pot yourself, trim the mounting pins off
 
 ### 17. Disc pot pins don't match the holes quite, bend like so:
 ![20190522_222416](https://user-images.githubusercontent.com/37023311/58368605-f2615e00-7ef7-11e9-94af-a42a3d525a35.jpg)
@@ -64,5 +68,10 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 - If you do this, trim also couple of millimeters of each leg
 - This slims the thickness a bit
 
-### 21. Plug the breakout boards on their correct places
+### 21. Plug the breakout boards on their correct places & your are done!
 ![20190522_224228](https://user-images.githubusercontent.com/37023311/58368615-f3928b00-7ef7-11e9-998f-dd63a359e335.jpg)
+
+------------
+
+### 22. Testing guide
+(TBD)
