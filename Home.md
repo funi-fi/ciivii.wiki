@@ -1,1 +1,1 @@
-Welcome to the ciivii wiki!
+FuniFi CiiVii is a compact, programmable control voltage (0-5V CV&gate) controller for synthesizers with analog inputs. There is a popular ATtiny85 microcontroller in the heart of the device which can be progrmmed with Arduino IDE and collection of example patches for sending analog voltages via 12Bit DAC and protective OpAmp. Assembly is easy, just a handful of inecxpensive componets and through-hole board layout.
