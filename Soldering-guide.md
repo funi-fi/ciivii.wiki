@@ -34,8 +34,9 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 ### 11. Flip board & solder the rest of the pins
 ![20190522_221402](https://user-images.githubusercontent.com/37023311/58368601-f1c8c780-7ef7-11e9-9048-b8c7230426fa.jpg)
 
-### 12. Trim the middle pin and small black taps off from the audio socket
+### 12. Trim the middle pin and small black taps off from the mono jacks
 ![20190522_221803](https://user-images.githubusercontent.com/37023311/58368603-f1c8c780-7ef7-11e9-8813-97fd1981864b.jpg)
+- if you chose to make the board without the sockets, solder the audio jacks and jump to #19
 
 ### 13. Snap all four pins carfully through holes and solder
 ![20190522_222018](https://user-images.githubusercontent.com/37023311/58368604-f1c8c780-7ef7-11e9-8c57-6814f0f628e2.jpg)
@@ -62,6 +63,11 @@ The feedback resistors R4 and R5 are not needed, but the resistor leg bridges a 
 - The black microcontroller board: Pins on the front side (side that has the components)
 - The red DAC board: Pins on the back side (side without components)
 - As with headers solder only one pin first & double check that pins on correct side, solder the rest
+- If you chose not to use sockets, solder the parts in this order:
+- Solder the TL072 op-amp first, pay attention to the direction, backside, dot facing up
+- The MCP4725 DAC next, place it over the op-amp, solder facing towards the mono jacks
+- Check here that the pot and pot resistor are in place
+- The Digispark breakout board last, place over pot resistor, USB port pointing out
 
 ### 20. After soldering the pins, you can remove the black plastic (optional)
 ![20190522_224113](https://user-images.githubusercontent.com/37023311/58368613-f2f9f480-7ef7-11e9-8a41-67ddaf98f209.jpg)
