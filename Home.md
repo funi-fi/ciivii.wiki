@@ -8,3 +8,6 @@ https://github.com/funi-fi/ciivii/wiki/Solder-guide
 
 ### Programming guide
 https://github.com/funi-fi/ciivii/wiki/Programming-guide
+
+### Problems? Add them here, click "New Issue"
+https://github.com/funi-fi/ciivii/issues
