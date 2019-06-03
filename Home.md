@@ -6,7 +6,7 @@ FuniFi CiiVii is a compact, programmable control voltage (0-5V CV&gate) controll
 https://github.com/funi-fi/ciivii
 
 ### Soldering guide
-https://github.com/funi-fi/ciivii/wiki/Solder-guide
+https://github.com/funi-fi/ciivii/wiki/Soldering-guide
 
 ### Programming guide
 https://github.com/funi-fi/ciivii/wiki/Programming-guide
